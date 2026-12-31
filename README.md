@@ -2,13 +2,14 @@
 
 An FPGA-based railway platform safety monitoring prototype that uses an IR obstacle avoidance sensor and an HC-SR04 ultrasonic sensor to detect potential hazards, with LED and buzzer alerts implemented in **Verilog HDL** on the **PYNQ-Z2**.
 
+![Status](https://img.shields.io/badge/Project%20Status-Completed-brightgreen)
 ![HDL](https://img.shields.io/badge/HDL-Verilog-blue)
 ![Board](https://img.shields.io/badge/Board-PYNQ--Z2-orange)
 ![Tool](https://img.shields.io/badge/Vivado-2017.4-red)
 ![Simulation](https://img.shields.io/badge/RTL%20Simulation-Passed-brightgreen)
 ![Hardware](https://img.shields.io/badge/Hardware%20Validation-Completed-brightgreen)
 
-> **Status:** RTL simulation, PYNQ-Z2 FPGA implementation and hardware validation are completed.
+> **Project Status: Completed.** RTL design, simulation, PYNQ-Z2 FPGA implementation, sensor interfacing and physical hardware validation are complete.
 
 > ⚠️ This is an **educational prototype**. It is not certified railway safety equipment.
 
@@ -132,6 +133,8 @@ flowchart TD
 
 ## 🧠 RTL Module Description
 
+All five RTL modules have been developed in Verilog HDL.
+
 | Module | Responsibility |
 |---|---|
 | `ir_sensor.v` | Processes the IR sensor input and detects obstacles. |
@@ -240,12 +243,13 @@ Smart-Railway-Platform-Safety-Monitor/
 
 | Stage | Status |
 |---|---|
-| RTL design | ✅ Completed |
+| RTL design using Verilog HDL | ✅ Completed |
+| Development of all five RTL modules | ✅ Completed |
 | Testbench development | ✅ Completed |
-| RTL simulation | ✅ Completed |
+| RTL simulation (5 of 5 test cases passed) | ✅ Completed |
 | FPGA implementation on PYNQ-Z2 | ✅ Completed |
 | Physical sensor interfacing | ✅ Completed |
-| Physical board validation | ✅ Completed |
+| Physical hardware validation | ✅ Completed |
 
 ---
 
@@ -264,4 +268,4 @@ Smart-Railway-Platform-Safety-Monitor/
 
 | Name | Role | Institution |
 |---|---|---|
-| _Your Name_ | Author | _Your College / Department_ |
+| Poornaesshwar T | Project Developer | R.M.K. College of Engineering and Technology |
