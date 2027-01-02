@@ -211,7 +211,29 @@ RTL simulation results:
 **All five RTL simulation test cases passed.**
 
 ---
+---
 
+## 📸 Simulation and Implementation Results
+
+### 1. RTL Behavioral Simulation
+
+The complete system was verified using the Vivado behavioral simulator. The waveform shows the sensor inputs, ultrasonic distance measurement, hazard status and corresponding LED and buzzer outputs.
+
+![RTL Simulation](Simulation.jpg)
+
+### 2. FPGA Synthesis Result
+
+The synthesized design view shows the mapped FPGA resources and the implementation of the RTL design for the Zynq-7020 device.
+
+![Synthesis Result](Sysnthesis.jpg)
+
+### 3. FPGA Implementation and Power Analysis
+
+The implementation results include the FPGA design view and the estimated on-chip power analysis generated using Vivado.
+
+![Implementation Result](Implementation.jpg)
+
+---
 ## 📁 Repository Structure
 
 ```text
